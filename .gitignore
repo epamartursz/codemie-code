@@ -82,6 +82,7 @@ docs/superpowers/runs/
 docs/superpowers/tasks/*/**/*.local.*
 docs/superpowers/tasks/*/**/*.local/
 docs/superpowers/qa-tasks/*/**/*.local.*
+docs/superpowers/qa-tasks/*/**/*.local/
 .claude/settings.local.json
 .superpowers
 /.rtk/
